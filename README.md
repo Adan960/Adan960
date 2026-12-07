@@ -1,3 +1,9 @@
+# 👩🏻‍💻 Cauã Rocha
+
+**`Desenvolvedor FullStack`**
+
+Me chamo Cauã, tenho 18 anos e sou de Pernambuco. Concluí o ensino médio no IFPE, com o curso técnico Análise e Desenvolvimento de Sistemas. Gosto muito de programação, principalmente WEB.
+
 ### 🤖 Linguagens e Tecnologias
 
 <img 
